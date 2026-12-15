@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is ROAS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Return on ad spend: the revenue from ads divided by the ad spend. A ROAS of 4 means $4 of revenue for every $1 spent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is break-even ROAS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The ROAS at which ad spend is exactly paid back by gross profit: 1 divided by your gross margin. At a 40% margin it is 2.5."
+      }
+    }
+  ]
+}

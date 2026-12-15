@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "@id": "https://www.example.com/#business",
+  "name": "Example Plumbing Co.",
+  "url": "https://www.example.com/",
+  "image": "https://www.example.com/images/storefront.jpg",
+  "telephone": "+1-555-010-0000",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "100 Main Street",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78701",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 30.2672,
+    "longitude": -97.7431
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Austin" },
+    { "@type": "City", "name": "Round Rock" }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    }
+  ]
+}

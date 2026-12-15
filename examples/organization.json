@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://arbdigital.agency/#org",
+  "name": "Arb Digital",
+  "legalName": "Arbsbuy (SMC-Private) Limited",
+  "url": "https://arbdigital.agency/",
+  "logo": "https://arbdigital.agency/assets/img/logo.png",
+  "foundingDate": "2025-09-30",
+  "email": "support@arbdigital.agency",
+  "telephone": "+92 300 2755369",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "SECP CUIN",
+    "value": "0310402"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Larkana",
+    "addressRegion": "Sindh",
+    "postalCode": "77150",
+    "addressCountry": "PK"
+  },
+  "sameAs": [
+    "https://github.com/arbdigitalagency"
+  ]
+}

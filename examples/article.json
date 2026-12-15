@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Choose a Plumber: 7 Questions to Ask",
+  "mainEntityOfPage": "https://www.example.com/blog/how-to-choose-a-plumber/",
+  "author": {
+    "@type": "Person",
+    "name": "Jane Example",
+    "url": "https://www.example.com/authors/jane-example/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Example Plumbing Co.",
+    "logo": { "@type": "ImageObject", "url": "https://www.example.com/images/logo.png" }
+  },
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-12-01",
+  "image": ["https://www.example.com/images/choose-a-plumber-16x9.jpg"]
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Technical SEO",
+  "serviceType": "Technical search engine optimization",
+  "url": "https://arbdigital.agency/technical-seo/",
+  "provider": {
+    "@type": "Organization",
+    "@id": "https://arbdigital.agency/#org",
+    "name": "Arb Digital"
+  },
+  "areaServed": { "@type": "Place", "name": "Worldwide" },
+  "description": "Crawl, index, speed and structured data fixes for websites."
+}
